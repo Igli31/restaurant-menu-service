@@ -1,0 +1,4 @@
+# Production has its own Pod, Service, and database volume.
+# CD overrides this fallback with the exact image published from main.
+image:
+  tag: sha-ea695bba47d663791316e9d129405ec0cb793372
